@@ -1,0 +1,8 @@
+.vscode
+Build
+Library
+Logs
+UserSettings
+
+*.csproj
+*.sln
